@@ -6,77 +6,92 @@ if (document.readyState === 'loading') {
 
 function init() {
     const data = {
-        name: 'Каталог товаров',
-        hasChildren: true,
-        items: [
-            {
-                name: 'Мойки',
-                hasChildren: true,
-                items: [
-                    {
-                        name: 'Ulgran1',
-                        hasChildren: true,
-                        items: [
-                            {
-                                name: 'SMT1',
-                                hasChildren: false,
-                                items: []
-                            },
-                            {
-                                name: 'SMT2',
-                                hasChildren: false,
-                                items: []
-                            }
-                        ]
-                    },
-                    {
-                        name: 'Ulgran2',
-                        hasChildren: true,
-                        items: [
-                            {
-                                name: 'SMT3',
-                                hasChildren: false,
-                                items: []
-                            },
-                            {
-                                name: 'SMT4',
-                                hasChildren: false,
-                                items: []
-                            }
-                        ]
-                    }
-                ]
-            },{
-                name: 'Фильтры',
-                hasChildren: true,
-                items: [
-                    {
-                        name: 'Ulgran3',
-                        hasChildren: true,
-                        items: [
-                            {
-                                name: 'SMT5',
-                                hasChildren: false,
-                                items: []
-                            },
-                            {
-                                name: 'SMT6',
-                                hasChildren: false,
-                                items: []
-                            }
-                        ]
-                    }
-                ]
-            }
-        ]
-    }
+		name: 'Каталог товаров',
+		hasChildren: true,
+		items: [
+			{
+				name: 'Мойки',
+				hasChildren: true,
+				items: [
+					{
+						name: 'Ulgran',
+						hasChildren: true,
+						items: [
+							{
+								name: 'Smth',
+								hasChildren: false,
+								items: []
+							},
+							{
+								name: 'Smth',
+								hasChildren: false,
+								items: []
+							}
+						]
+					},
+					{
+						name: 'Vigro Mramor',
+						hasChildren: false,
+						items: []
+					},
+					{
+						name: 'Handmade',
+						hasChildren: true,
+						items: [
+							{
+								name: 'Smth',
+								hasChildren: false,
+								items: []
+							},
+							{
+								name: 'Smth',
+								hasChildren: false,
+								items: []
+							}
+						]
+					},
+					{
+						name: 'Vigro Glass',
+						hasChildren: false,
+						items: []
+					}
+				]
+			},
+			{
+				name: 'Фильтры',
+				hasChildren: true,
+				items: [
+					{
+						name: 'Ulgran',
+						hasChildren: true,
+						items: [
+							{
+								name: 'Smth',
+								hasChildren: false,
+								items: []
+							},
+							{
+								name: 'Smth',
+								hasChildren: false,
+								items: []
+							}
+						]
+					},
+					{
+						name: 'Vigro Mramor',
+						hasChildren: false,
+						items: []
+					}
+				]
+			}
+		]
+	}
 
 
     const items = new ListItems(document.getElementById('list-items'), data)
     items.render()
     items.init()
 
-    /*console.log(items.renderTest(data));*/
 
     function ListItems(el, data) {
         this.el = el;
@@ -135,7 +150,6 @@ function init() {
             return `
                 <div class="list-item">
                     <div class="list-item__inner">
-                        <img class="list-item__arrow" src="src/assets/img/chevron-down.png" alt="chevron-down">
                         <img class="list-item__folder" src="src/assets/img/folder.png" alt="folder">
                         <span>${data.name}</span>
                     </div>
