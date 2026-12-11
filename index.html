@@ -9,32 +9,17 @@
     <title>Главная Страница</title>
 </head>
 <body>
-<div class="tic-tac-toe-wrapper">
-    <button class="button" id="restart-btn">
-        Рестарт
-    </button>
-
-    <div class="tic-tac-toe__current-move">
-        Сейчас ходит:
-        
-        <span id="move-value"></span>
+<main>
+    <div id="game-wrap">
+      <table id="game"></table>
     </div>
-
-    <div class="tic-tac-toe-inner">
-        <div class="tic-tac-toe" id="tic-tac-toe">
-            <div class="tic-tac-toe__ceil" data-row="1" data-col="1"></div>
-            <div class="tic-tac-toe__ceil" data-row="1" data-col="2"></div>
-            <div class="tic-tac-toe__ceil" data-row="1" data-col="3"></div>
-            <div class="tic-tac-toe__ceil" data-row="2" data-col="1"></div>
-            <div class="tic-tac-toe__ceil" data-row="2" data-col="2"></div>
-            <div class="tic-tac-toe__ceil" data-row="2" data-col="3"></div>
-            <div class="tic-tac-toe__ceil" data-row="3" data-col="1"></div>
-            <div class="tic-tac-toe__ceil" data-row="3" data-col="2"></div>
-            <div class="tic-tac-toe__ceil" data-row="3" data-col="3"></div>
-        </div>
+    <div id="menu">
+      <div id="playButton" class="menuButton">Старт</div>
+      <div id="newGameButton" class="menuButton">Новая игра</div>
+      <div class="score-box">Счёт: <span id="schet">0</span></div>
     </div>
-</div>
+</main>
 
-<script src="tic-tac-toe.js" type="module"></script>
+<script src="./index.js"></script>
 </body>
 </html>
